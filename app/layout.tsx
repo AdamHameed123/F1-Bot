@@ -2,7 +2,7 @@ import './global.css'
 
 export const metadata = {
   title: 'F1GPT',
-  description: 'An AI assistant for Formula 1 fans or newcomers who have questions',
+  description: 'An AI assistant for Formula 1 fans or newcomers who have questions about the sport.',
 }
 
 export default function RootLayout({
